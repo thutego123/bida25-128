@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Share your experience with VEETROS. We value your feedback to serve you better." />
+  <title>VEETROS | Rate Your Experience</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Internal styles for the Star Rating component */
+    .rating-container {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .rating-container input { display: none; }
+    .rating-container label {
+      cursor: pointer;
+      font-size: 2rem;
+      color: #ddd;
+      transition: color 0.2s;
+    }
+    .rating-container input:checked ~ label,
+    .rating-container label:hover,
+    .rating-container label:hover ~ label {
+      color: var(--yellow);
+    }
+    .feedback-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="VEETROS Home">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href= "feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-label="Feedback page header">
+      <h1>Your Feedback</h1>
+      <p>How did we do? Tell us about your recent visit or order.</p>
+    </section>
+
+    <section class="section">
+      <div class="feedback-container">
+        <div class="contact-form" role="region" aria-label="Feedback form">
+          <h3>Rate Your Experience</h3>
+          
+          <form id="feedbackForm" novalidate>
+            
+            <div class="form-group">
+              <label>Overall Rating <span style="color: #E8001D;">*</span></label>
+              <div class="rating-container">
+                <input type="radio" name="rating" id="star5" value="5"><label for="star5"><i class="fa-solid fa-star"></i></label>
+                <input type="radio" name="rating" id="star4" value="4"><label for="star4"><i class="fa-solid fa-star"></i></label>
+                <input type="radio" name="rating" id="star3" value="3"><label for="star3"><i class="fa-solid fa-star"></i></label>
+                <input type="radio" name="rating" id="star2" value="2"><label for="star2"><i class="fa-solid fa-star"></i></label>
+                <input type="radio" name="rating" id="star1" value="1"><label for="star1"><i class="fa-solid fa-star"></i></label>
+              </div>
+              <span class="error-msg" id="ratingError" role="alert">Please select a rating.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name">
+            </div>
+
+            <div class="form-group">
+              <label for="visit">Branch Visited</label>
+              <select id="visit" name="visit">
+                <option value="">-- Select a Location --</option>
+                <option value="main-mall">Main Mall</option>
+                <option value="airport-junction">Airport Junction</option>
+                <option value="game-city">Game City</option>
+                <option value="delivery">Online / Delivery</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="feedback">Comments <span style="color: #E8001D;">*</span></label>
+              <textarea id="feedback" name="feedback" placeholder="What did you love? How can we improve?" required></textarea>
+              <span class="error-msg" id="feedbackError" role="alert">Please share your thoughts.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Submit Feedback
+            </button>
+
+            <div class="success-message" id="successMessage" role="status">
+              <i class="fa-solid fa-circle-check" style="color: #28a745; margin-right: 8px;"></i>
+              <strong>Thank you!</strong> Your feedback helps us make VEETROS better for everyone.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+        <p>Botswana's favourite fast food restaurant. Bold flavours, fresh ingredients, and a passion for good food.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <address>
+          Gaborone, Botswana<br>
+          +267 123 4567
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VEETROS. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ======== META TAGS ======== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VEETROS - Botswana's favourite fast food restaurant. Burgers, grills, and more!" />
+  <title>VEETROS | Home</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS (ONLY loaded on this page) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Our Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Home page specific styles -->
+  <style>
+    /* --- HERO SECTION --- */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                  url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1400&q=80') center/cover no-repeat;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: #278afc;
+      color: #111;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      line-height: 1.1;
+    }
+    .hero h1 span { color: #1780e2; }
+    .hero p {
+      font-size: 1.2rem;
+      color: rgba(255,255,255,0.85);
+      max-width: 550px;
+      margin: 0 auto 30px;
+    }
+    @media (max-width: 600px) { .hero h1 { font-size: 2.8rem; } }
+
+    /* --- MARQUEE STRIP --- */
+    .promo-strip {
+      background: #0074e8;
+      padding: 12px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .promo-strip span {
+      display: inline-block;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 0 40px;
+      animation: marquee 20s linear infinite;
+    }
+    @keyframes marquee {
+      0%   { transform: translateX(100vw); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* --- FEATURED CARDS (Bootstrap grid) --- */
+    .featured-section { background: #f5f5f5; padding: 70px 0; }
+    .featured-section h2 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      font-size: 2.2rem;
+      position: relative;
+      display: inline-block;
+      padding-bottom: 12px;
+    }
+    .featured-section h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #0059e8;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Bootstrap card overrides */
+    .food-card { border: none; border-radius: 10px; overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; }
+    .food-card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(0,0,0,0.15) !important; }
+    .food-card .card-img-top { height: 200px; object-fit: cover; }
+    .food-card .badge-price {
+      background: #006ce8;
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      padding: 5px 14px;
+      border-radius: 4px;
+    }
+    .food-card .card-title { font-family: 'Oswald', sans-serif; font-size: 1.2rem; }
+
+    
+    /* --- DEALS BANNER --- */
+    .deals-banner {
+      background: linear-gradient(135deg, #10009a, #0502bd);
+      padding: 70px 0;
+      text-align: center;
+      color: #ffffff;
+    }
+    .deals-banner h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .deals-banner p { font-size: 1.1rem; opacity: 0.9; max-width: 500px; margin: 0 auto 25px; color: #000000; }
+
+    
+    .review-card .stars { color: #FFC300; font-size: 1.1rem; margin-bottom: 15px; }
+    .review-card p { color: #555; font-style: italic; }
+    .review-card .reviewer { font-family: 'Oswald', sans-serif; color: #111; letter-spacing: 1px; }
+
+    /* Bootstrap colour override for btn */
+    .btn-veetros-red   { background: #005ab4; color: #fff; border: none; font-family: 'Oswald', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; padding: 12px 35px; border-radius: 4px; transition: all 0.3s; }
+    .btn-veetros-red:hover { background: #e93232; color: #fff; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(232, 0, 0, 0.4); }
+    .btn-veetros-yellow { background: #ffffff; color: #111; border: none; font-family: 'Oswald', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; padding: 12px 35px; border-radius: 4px; transition: all 0.3s; }
+    .btn-veetros-yellow:hover { background: #0060e6; color: #111; transform: translateY(-2px); }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======================================================
+       BOOTSTRAP NAVBAR (Only on Home Page)
+  ======================================================= -->
+  <nav class="navbar navbar-expand-lg" style="background-color: #111; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+    <div class="container">
+
+      <!-- Brand / Logo -->
+      <a class="navbar-brand" href="index.html" style="font-family: 'Oswald', sans-serif; font-size: 1.8rem; letter-spacing: 3px; color: #ffffff; text-transform: uppercase;">
+        VEE<span style="color: #009fe8;">TRO</span>S
+      </a>
+
+      <!-- Hamburger toggler button (Bootstrap built-in) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"
+              style="border-color: #016eea;">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #0273d6;">
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff;">
+              About Us
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff;">
+              Menu
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff;">
+              Gallery
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="feedback.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff;">
+              Feedback
+            </a>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html"
+               style="font-family: 'Oswald', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff;">
+              Contact
+            </a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-veetros-red" href="menu.html">Order Now</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- ======================================================
+       HERO SECTION
+  ======================================================= -->
+  <section class="hero" aria-label="Hero banner">
+    <div class="container">
+      <h1>Taste The <span>Fire</span><br>Feel The Flavour</h1>
+      <p>Fresh ingredients. Bold flavours. Every bite tells a story. Come taste what Veetros is all about.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="menu.html" class="btn btn-veetros-red">
+          <i class="fa-solid fa-utensils me-2"></i>View Our Menu
+        </a>
+        <a href="about.html" class="btn btn-outline-light" style="font-family: 'Oswald', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; padding: 12px 35px;">
+          Our Story
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       FEATURED MEALS SECTION (Bootstrap Grid + Cards)
+  ======================================================= -->
+  <section class="featured-section" aria-label="Featured meals">
+    <div class="container">
+
+      <!-- Section Heading -->
+      <div class="text-center mb-5">
+        <h2>Featured <span style="color: #0a78f5;">Meals</span></h2>
+        <p class="text-muted mt-3">Our crowd-favourite dishes, freshly made every day.</p>
+      </div>
+
+      <!-- Bootstrap 3-column grid of food cards -->
+      <div class="row g-4">
+
+        <!-- Card 1: Signature Burger -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+                 class="card-img-top"
+                 alt="Veetros Signature Burger - a stacked double cheeseburger"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2" style="font-size: 0.75rem; letter-spacing: 0.5px;">BESTSELLER</span>
+              <h5 class="card-title">Veetros Signature Burger</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Double beef patty, cheddar cheese, house sauce, fresh lettuce and tomato on a toasted brioche bun.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 45.00</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Grilled Chicken -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="images/meal1.jpg"
+                 class="card-img-top"
+                 alt="Veetros Grilled Chicken Platter with sides"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge text-white mb-2" style="background: #0074e8; font-size: 0.75rem; letter-spacing: 0.5px;">GRILLED</span>
+              <h5 class="card-title">Go Swa Motho Sharing Meal</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Marinated in Veetros' secret spice blend, char-grilled to perfection.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 149.95</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Family Meal Deal -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="images/meal2.jpg"
+                 class="card-img-top"
+                 alt="Veetros Family Meal Deal - burgers and fries for the family"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2" style="font-size: 0.75rem; letter-spacing: 0.5px;">FAMILY DEAL</span>
+              <h5 class="card-title">Family Feast Bundle</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Full Grilled Chicken + 8 Fried Pieces + Side + 2L Pepsi. The perfect meal to share with those you love.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 269.95</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Loaded Fries -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80"
+                 class="card-img-top"
+                 alt="Veetros Loaded Fries with cheese and toppings"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge text-white mb-2" style="background: #0055e8; font-size: 0.75rem; letter-spacing: 0.5px;">SIDES</span>
+              <h5 class="card-title">Loaded Cheese Fries</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Golden crispy fries smothered in melted cheddar, jalapeños, and our signature dipping sauce.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 25.00</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Chicken Wings -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="images/meal3.jpg"
+                 class="card-img-top"
+                 alt="Veetros Spicy Chicken Wings"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2" style="font-size: 0.75rem; letter-spacing: 0.5px;">POPULAR</span>
+              <h5 class="card-title">Taku Taku Box Meal</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Finger-lickin' good every single time.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 59.95</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Fruit Shake -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card food-card shadow-sm h-100">
+            <img src="images/drink.jpg"
+                 class="card-img-top"
+                 alt="Veetros Fresh Fruit Juice and milkshakes"
+                 width="600" height="200" />
+            <div class="card-body">
+              <span class="badge text-white mb-2" style="background: #28a745; font-size: 0.75rem; letter-spacing: 0.5px;">DRINKS</span>
+              <h5 class="card-title">Sparkling Sips</h5>
+              <p class="card-text text-muted" style="font-size: 0.9rem;">
+                Blended fresh tropical fruits — mango, pineapple, or mixed berry. Refreshing and natural.
+              </p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge-price">P 18.95</span>
+                <a href="menu.html" class="btn btn-veetros-red btn-sm">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+
+      <!-- CTA below cards -->
+      <div class="text-center mt-5">
+        <a href="menu.html" class="btn btn-veetros-yellow">
+          See Full Menu <i class="fa-solid fa-arrow-right ms-2"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- ======================================================
+       DEALS BANNER
+  ======================================================= -->
+  <section class="deals-banner" aria-label="Current deals">
+    <div class="container">
+      <h2>Today's Special Deal</h2>
+      <p>Buy any burger, get free fries! Available every day from 12pm – 3pm. Don't miss out.</p>
+      <a href="menu.html" class="btn btn-veetros-yellow">
+        Grab the Deal <i class="fa-solid fa-tags ms-2"></i>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       FOOTER (Shared on all pages)
+  ======================================================= -->
+  <footer>
+    <div class="footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+        <p>Botswana's favourite fast food restaurant. Bold flavours, fresh ingredients, and a passion for good food since day one.</p>
+        <div class="footer-social" style="margin-top: 20px;">
+          <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right me-2" style="font-size:0.7rem;"></i>Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-chevron-right me-2" style="font-size:0.7rem;"></i>About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-chevron-right me-2" style="font-size:0.7rem;"></i>Our Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-chevron-right me-2" style="font-size:0.7rem;"></i>Gallery</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-chevron-right me-2" style="font-size:0.7rem;"></i>Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Menu Highlights -->
+      <div class="footer-col">
+        <h4>Our Menu</h4>
+        <ul>
+          <li><a href="menu.html">Burgers</a></li>
+          <li><a href="menu.html">Grilled Chicken</a></li>
+          <li><a href="menu.html">Sides &amp; Fries</a></li>
+          <li><a href="menu.html">Drinks</a></li>
+          <li><a href="menu.html">Family Deals</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <address>
+          <i class="fa-solid fa-location-dot" style="color:#e80000; margin-right: 8px;"></i> Gaborone, Botswana<br><br>
+          <i class="fa-solid fa-phone" style="color:#e80000; margin-right: 8px;"></i>
+          <a href="tel:+2671234567" style="color:#aaa;">+267 123 4567</a><br><br>
+          <i class="fa-solid fa-envelope" style="color:#e80000; margin-right: 8px;"></i>
+          <a href="mailto:info@veetros.co.bw" style="color:#aaa;">info@veetros.co.bw</a><br><br>
+          <i class="fa-solid fa-clock" style="color:#e80000; margin-right: 8px;"></i> Mon–Sun: 8:00 AM – 10:00 PM
+        </address>
+      </div>
+
+    </div>
+
+    <!-- Copyright bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 <a href="index.html">VEETROS</a>. All rights reserved. |
+        Follow us on <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap 5 JS Bundle (includes Popper) - ONLY on index.html -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Our custom JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the VEETROS menu – burgers, grilled chicken, sides, drinks, and family deals." />
+  <title>VEETROS | Our Menu</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <!-- NO Bootstrap on this page -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ======================================================
+       NAVIGATION (Custom, No Bootstrap)
+  ======================================================= -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="VEETROS Home">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href= "feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-label="Menu page header">
+      <h1>Our Menu</h1>
+      <p>Fresh, bold, and made to order. Something for everyone.</p>
+    </section>
+
+
+    <!-- ======================================================
+         MENU SECTION
+    ======================================================= -->
+    <section class="section" aria-label="Food menu">
+      <div class="container">
+
+        <!-- Category Filter Tabs (toggled by JS) -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" data-category="all" role="tab" aria-selected="true">All Items</button>
+          <button class="menu-tab" data-category="burgers" role="tab" aria-selected="false">Burgers</button>
+          <button class="menu-tab" data-category="chicken" role="tab" aria-selected="false">Chicken</button>
+          <button class="menu-tab" data-category="sides" role="tab" aria-selected="false">Sides</button>
+          <button class="menu-tab" data-category="drinks" role="tab" aria-selected="false">Drinks</button>
+          <button class="menu-tab" data-category="deals" role="tab" aria-selected="false">Deals</button>
+        </div>
+
+        <!-- Menu Grid (all cards shown by default, JS filters) -->
+        <div class="menu-grid">
+
+          <!-- ======= BURGERS ======= -->
+
+          <!-- Item 1 -->
+          <article class="menu-card" data-category="burgers">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+                 alt="Veetros Signature Double Burger"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Burgers</span>
+              <h4>Veetros Signature Burger</h4>
+              <p>Double beef patty, cheddar, house sauce, lettuce, tomato, on a toasted brioche bun.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 45.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="menu-card" data-category="burgers">
+            <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=600&q=80"
+                 alt="Veetros Classic Cheeseburger"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Burgers</span>
+              <h4>Classic Cheeseburger</h4>
+              <p>Single beef patty with American cheese, pickles, onions, mustard and ketchup.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 30.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="menu-card" data-category="burgers">
+            <img src="images/meal5.jpg"
+                 alt="Veetros Mushroom Swiss Burger"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Burgers</span>
+              <h4>Veetro's Flavour Packed Burgers</h4>
+              <p>Bite into Veetro's chicken filled burgers</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 39.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ======= CHICKEN ======= -->
+
+          <!-- Item 4 -->
+          <article class="menu-card" data-category="chicken">
+            <img src="images/meal1.jpg"
+                 alt="Veetros Spicy Grilled Chicken Platter"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Chicken</span>
+              <h4>Go Swa Motho Sharing Meal</h4>
+              <p>Marinated in Veetros' secret spice blend, char-grilled to perfection..</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 149.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="menu-card" data-category="chicken">
+            <img src="images/meal7.jpg"
+                 alt="Veetros BBQ Chicken Wings"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Chicken</span>
+              <h4>Chicken Wraps Meal</h4>
+              <p>The perfect meal to share with those you love.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 39.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="menu-card" data-category="chicken">
+            <img src="images/meal6.jpg"
+                 alt="Veetros Crispy Chicken Sandwich"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Chicken</span>
+              <h4>1/4  Grilled Chicken Meal</h4>
+              <p>Finger-lickin' good every single time, with a side of pap or rise and 330ml                                                    '</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 49.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ======= SIDES ======= -->
+
+          <!-- Item 7 -->
+          <article class="menu-card" data-category="sides">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80"
+                 alt="Veetros Loaded Cheese Fries"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Sides</span>
+              <h4>Loaded Cheese Fries</h4>
+              <p>Golden fries smothered in cheddar cheese sauce, jalapeños, and spring onion.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 25.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 8 -->
+          <article class="menu-card" data-category="sides">
+            <img src="https://images.unsplash.com/photo-1551248429-40975aa4de74?w=600&q=80"
+                 alt="Veetros Coleslaw and Salad sides"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Sides</span>
+              <h4>Creamy Coleslaw</h4>
+              <p>House-made coleslaw with a tangy, creamy dressing. The perfect partner for any meal.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 12.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 9 -->
+          <article class="menu-card" data-category="sides">
+            <img src="images/meal8.jpg"
+                 alt="Veetros Regular Fries"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Sides</span>
+              <h4>Regular Fries</h4>
+              <p>Perfectly salted, crispy golden fries. A classic that never gets old.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 15.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ======= DRINKS ======= -->
+
+          <!-- Item 10 -->
+          <article class="menu-card" data-category="drinks">
+            <img src="images/drink2.jpg"
+                 alt="Veetros Fresh Fruit Shake"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Drinks</span>
+              <h4>Fresh Fruit Shake</h4>
+              <p>Blended fresh tropical fruits — mango, pineapple, or mixed berry. 100% natural.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 18.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 11 -->
+          <article class="menu-card" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=600&q=80"
+                 alt="Veetros Cold Soft Drinks and sodas"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Drinks</span>
+              <h4>Soft Drinks</h4>
+              <p>Choose from Coke, Fanta, Sprite, or Cream Soda. Served ice cold.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 8.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 12 -->
+          <article class="menu-card" data-category="drinks">
+            <img src="images/drink.jpg"
+                 alt="Veetros Freshly Squeezed Orange Juice"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Drinks</span>
+              <h4>Sparkling Sips</h4>
+              <p>Orange or guava, freshly squeezed to order. No added sugar or preservatives.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 18.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ======= DEALS ======= -->
+
+          <!-- Item 13 -->
+          <article class="menu-card" data-category="deals">
+            <img src="images/meal2.jpg"
+                 alt="Veetros Family Feast Meal Deal"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Deals</span>
+              <h4>Family Feast Bundle</h4>
+              <p>Full Grilled Chicken + 8 Fried Pieces + Side + 2L Pepsi. The perfect meal to share with those you love.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 269.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 14 -->
+          <article class="menu-card" data-category="deals">
+            <img src="images/meal1.jpg"
+                 alt="Veetros Combo Deal - Burger Fries and Drink"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Deals</span>
+              <h4>Combo Meal Deal</h4>
+              <p>Any burger + regular fries + any soft drink. The classic combo at a discounted price.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 149.95</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 15 -->
+          <article class="menu-card" data-category="deals">
+            <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=600&q=80"
+                 alt="Veetros Lunch Special - Chicken and Fries"
+                 width="600" height="200" />
+            <div class="menu-card-body">
+              <span class="menu-category-label">Deals</span>
+              <h4>Lunch Special</h4>
+              <p>Grilled chicken + fries + drink. Available weekdays 12pm–3pm only.</p>
+              <div class="menu-card-footer">
+                <span class="menu-price">P 55.00</span>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Order</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /menu-grid -->
+
+      </div><!-- /container -->
+    </section>
+
+  </main>
+
+
+  <!-- ======================================================
+       FOOTER
+  ======================================================= -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+        <p>Botswana's favourite fast food restaurant. Bold flavours, fresh ingredients, and a passion for good food.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Menu</h4>
+        <ul>
+          <li><a href="menu.html">Burgers</a></li>
+          <li><a href="menu.html">Grilled Chicken</a></li>
+          <li><a href="menu.html">Sides &amp; Fries</a></li>
+          <li><a href="menu.html">Drinks</a></li>
+          <li><a href="menu.html">Family Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <address>
+          <i class="fa-solid fa-location-dot" style="color:#E8001D; margin-right: 8px;"></i> Gaborone, Botswana<br><br>
+          <i class="fa-solid fa-phone" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="tel:+2671234567" style="color:#aaa;">+267 123 4567</a><br><br>
+          <i class="fa-solid fa-envelope" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="mailto:info@veetros.co.bw" style="color:#aaa;">info@veetros.co.bw</a><br><br>
+          <i class="fa-solid fa-clock" style="color:#E8001D; margin-right: 8px;"></i> Mon–Sun: 8:00 AM – 10:00 PM
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <a href="index.html">VEETROS</a>. All rights reserved. |
+        Follow us on <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

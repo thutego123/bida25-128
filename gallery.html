@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse the VEETROS photo gallery – food, restaurant, and team photos." />
+  <title>VEETROS | Gallery</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <!-- NO Bootstrap on this page -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Lightbox style for full-screen image preview -->
+  <style>
+    /* Lightbox overlay */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.active { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 85vh;
+      border-radius: 6px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.8);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      color: #fff;
+      font-size: 2.5rem;
+      cursor: pointer;
+      line-height: 1;
+      background: none;
+      border: none;
+    }
+    .lightbox-close:hover { color: #E8001D; }
+    .lightbox-caption {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 1px;
+      font-size: 1rem;
+      background: rgba(0,0,0,0.6);
+      padding: 8px 20px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======================================================
+       NAVIGATION (Custom CSS)
+  ======================================================= -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="VEETROS Home">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href= "feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-label="Gallery page header">
+      <h1>Our Gallery</h1>
+      <p>A taste of what we do. Fresh food, great vibes, and happy customers.</p>
+    </section>
+
+
+    <!-- ======================================================
+         GALLERY SECTION
+    ======================================================= -->
+    <section class="section" aria-label="Photo gallery">
+      <div class="container">
+
+        <!-- Filter Buttons (controlled by JS) -->
+        <div class="gallery-filter" role="group" aria-label="Gallery filters">
+          <button class="filter-btn active" data-filter="all">All Photos</button>
+          <button class="filter-btn" data-filter="food">Our Food</button>
+          <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+          <button class="filter-btn" data-filter="team">Our Team</button>
+        </div>
+
+        <!-- Photo Grid -->
+        <!-- Each item has data-category for JS filtering and a data-caption for the lightbox -->
+        <div class="gallery-grid" role="list" aria-label="Gallery images">
+
+          <!-- FEATURED large photo -->
+          <div class="gallery-item featured"
+               data-category="food"
+               data-caption="Our Signature Double Burger"
+               role="listitem"
+               tabindex="0"
+               aria-label="View: Our Signature Double Burger">
+            <img src="images/meal3.jpg"
+                 alt="Veetros Signature Double Burger close-up"
+                 width="700" height="515" />
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </div>
+          </div>
+
+          <!-- Food photos -->
+          <div class="gallery-item" data-category="food" data-caption="Spicy Grilled Chicken Platter" tabindex="0" aria-label="View: Spicy Grilled Chicken Platter">
+            <img src="images/meal1.jpg"
+                 alt="Veetros Spicy Grilled Chicken Platter with fries and salad"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food" data-caption="Loaded Cheese Fries" tabindex="0" aria-label="View: Loaded Cheese Fries">
+            <img src="images/meal2.jpg"
+                 alt="Veetros Loaded Cheese Fries with jalapeños"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food" data-caption="BBQ Chicken Wings" tabindex="0" aria-label="View: BBQ Chicken Wings">
+            <img src="images/meal3.jpg"
+                 alt="Veetros BBQ Chicken Wings with dipping sauce"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food" data-caption="Family Feast Bundle" tabindex="0" aria-label="View: Family Feast Bundle">
+            <img src="images/meal4.jpg"
+                 alt="Veetros Family Feast Bundle - burgers fries and drinks"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="food" data-caption="Fresh Tropical Fruit Shake" tabindex="0" aria-label="View: Fresh Fruit Shake">
+            <img src="images/meal2.jpg"
+                 alt="Veetros Fresh Tropical Fruit Shake in glass"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <!-- Restaurant photos -->
+          <div class="gallery-item" data-category="restaurant" data-caption="Inside Veetros Restaurant" tabindex="0" aria-label="View: Inside Veetros Restaurant">
+            <img src="images/gal1.jpg"
+                 alt="Inside Veetros restaurant - dining area and ambience"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="restaurant" data-caption="Veetros Kitchen in Action" tabindex="0" aria-label="View: Kitchen in Action">
+            <img src="images/gal2.jpg"
+                 alt="Veetros restaurant kitchen with staff preparing food"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="restaurant" data-caption="Veetros Counter Service" tabindex="0" aria-label="View: Counter Service">
+            <img src="images/gal3.jpg"
+                 alt="Veetros restaurant front counter and service area"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <!-- Team photos -->
+          <div class="gallery-item" data-category="team" data-caption="Our Amazing Team" tabindex="0" aria-label="View: Our Team">
+            <img src="images/vee2.jpg"
+                 alt="Veetros Head Chef in the kitchen"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+          <div class="gallery-item" data-category="team" data-caption="Serving with Passion" tabindex="0" aria-label="View: Staff Member">
+            <img src="images/img2.jpg"
+                 alt="Veetros team member smiling and ready to serve customers"
+                 width="600" height="250" />
+            <div class="gallery-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+          </div>
+
+        </div><!-- /gallery-grid -->
+
+      </div><!-- /container -->
+    </section>
+
+  </main>
+
+
+  <!-- ======================================================
+       LIGHTBOX (Full-screen image preview, toggled by JS)
+  ======================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+    <img id="lightboxImg" src="" alt="Enlarged gallery image" width="900" height="600" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Lightbox JavaScript (inline on this page for simplicity) -->
+  <script>
+    // Open the lightbox when a gallery item is clicked
+    document.querySelectorAll('.gallery-item').forEach(function (item) {
+      item.addEventListener('click', function () {
+        const img     = item.querySelector('img');
+        const caption = item.getAttribute('data-caption') || '';
+
+        // Set the lightbox image source and caption
+        document.getElementById('lightboxImg').src     = img.src;
+        document.getElementById('lightboxImg').alt     = img.alt;
+        document.getElementById('lightboxCaption').textContent = caption;
+
+        // Show the lightbox
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden'; // Prevent background scrolling
+      });
+
+      // Allow keyboard users (Enter/Space) to open lightbox
+      item.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          item.click();
+        }
+      });
+    });
+
+    // Close lightbox when clicking the X button
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+
+    // Close lightbox when clicking outside the image
+    document.getElementById('lightbox').addEventListener('click', function (e) {
+      if (e.target === this) closeLightbox();
+    });
+
+    // Close lightbox with Escape key
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = ''; // Restore scrolling
+    }
+  </script>
+
+
+  <!-- ======================================================
+       FOOTER
+  ======================================================= -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+        <p>Botswana's favourite fast food restaurant. Bold flavours, fresh ingredients, and a passion for good food.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Menu</h4>
+        <ul>
+          <li><a href="menu.html">Burgers</a></li>
+          <li><a href="menu.html">Grilled Chicken</a></li>
+          <li><a href="menu.html">Sides &amp; Fries</a></li>
+          <li><a href="menu.html">Drinks</a></li>
+          <li><a href="menu.html">Family Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <address>
+          <i class="fa-solid fa-location-dot" style="color:#E8001D; margin-right: 8px;"></i> Gaborone, Botswana<br><br>
+          <i class="fa-solid fa-phone" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="tel:+2671234567" style="color:#aaa;">+267 123 4567</a><br><br>
+          <i class="fa-solid fa-envelope" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="mailto:info@veetros.co.bw" style="color:#aaa;">info@veetros.co.bw</a><br><br>
+          <i class="fa-solid fa-clock" style="color:#E8001D; margin-right: 8px;"></i> Mon–Sun: 8:00 AM – 10:00 PM
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <a href="index.html">VEETROS</a>. All rights reserved. |
+        Follow us on <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

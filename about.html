@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn the story behind VEETROS – Botswana's favourite fast food restaurant." />
+  <title>VEETROS | About Us</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Our External Stylesheet (NO Bootstrap on this page) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ======================================================
+       NAVIGATION (Custom CSS - No Bootstrap)
+  ======================================================= -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="VEETROS Home">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+      </a>
+
+      <!-- Hamburger button (mobile) - toggled by JS -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href= "feedback.html">Feedback</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <!-- ======================================================
+       MAIN CONTENT
+  ======================================================= -->
+  <main>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero page-hero-about" aria-label="About Us page header">
+  <h1>About Us</h1>
+  <p>The story behind Botswana's boldest fast food brand.</p>
+</section>
+
+
+    <!-- ---- OUR STORY SECTION ---- -->
+    <section class="section" aria-label="Our story">
+      <div class="about-grid">
+
+        <!-- Left: Image -->
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700&q=80"
+               alt="Veetros kitchen staff preparing fresh food"
+               width="700" height="420" />
+        </div>
+
+        <!-- Right: Story Text -->
+        <div class="about-text">
+          <h2>Who We <span>Are</span></h2>
+          <p>
+            Veetros was born out of a simple but powerful idea: that Botswana deserved a fast food
+            experience that was truly its own bold, flavourful, and made with real ingredients
+            by people who genuinely care about food.
+          </p>
+          <p>
+            Founded in Gaborone, Veetros has quickly grown into one of the most talked-about
+            fast food brands in the country. From our signature flame-grilled burgers to our
+            crispy chicken platters, every item on our menu is crafted with pride and precision.
+          </p>
+          <p>
+            We believe good food brings people together. Whether you're grabbing a quick lunch,
+            celebrating a family milestone, or just treating yourself after a long day  Veetros
+            is the place to be.
+          </p>
+          <a href="menu.html" class="btn btn-primary" style="margin-top: 10px;">
+            <i class="fa-solid fa-utensils" style="margin-right: 8px;"></i>Explore Our Menu
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ---- NUMBERS / STATS STRIP ---- -->
+    <div class="values-strip" aria-label="Veetros statistics">
+      <div class="values-grid">
+
+        <div class="value-item">
+          <div class="icon">&#127829;</div>
+          <h3>5,000+</h3>
+          <p>Meals served daily</p>
+        </div>
+
+        <div class="value-item">
+          <div class="icon">&#11088;</div>
+          <h3>4.8</h3>
+          <p>Average customer rating</p>
+        </div>
+
+        <div class="value-item">
+          <div class="icon">&#128205;</div>
+          <h3>2+</h3>
+          <p>Locations in Botswana</p>
+        </div>
+
+        <div class="value-item">
+          <div class="icon">&#129309;</div>
+          <h3>100%</h3>
+          <p>Passion in every bite</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ---- OUR MISSION & VALUES ---- -->
+    <section class="section" style="background: #f5f5f5;" aria-label="Mission and values">
+      <div class="section-title">
+        <h2>Our Mission &amp; Values</h2>
+        <p>What drives us every day to serve the best food in Botswana.</p>
+      </div>
+
+      <!-- Simple 3-column layout using CSS grid from style.css -->
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 1000px; margin: 0 auto;">
+
+        <!-- Value 1 -->
+        <div style="text-align: center; padding: 30px 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.07);">
+          <div style="font-size: 2.5rem; margin-bottom: 15px;">&#127807;</div>
+          <h4 style="font-family: 'Oswald', sans-serif; margin-bottom: 10px;">Fresh Always</h4>
+          <p style="font-size: 0.9rem;">We use only fresh, locally sourced ingredients. No frozen shortcuts, ever.</p>
+        </div>
+
+        <!-- Value 2 -->
+        <div style="text-align: center; padding: 30px 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.07);">
+          <div style="font-size: 2.5rem; margin-bottom: 15px;">&#128587;</div>
+          <h4 style="font-family: 'Oswald', sans-serif; margin-bottom: 10px;">Community First</h4>
+          <p style="font-size: 0.9rem;">Veetros is a Botswana brand. We invest in our community and support local suppliers.</p>
+        </div>
+
+        <!-- Value 3 -->
+        <div style="text-align: center; padding: 30px 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.07);">
+          <div style="font-size: 2.5rem; margin-bottom: 15px;">&#127942;</div>
+          <h4 style="font-family: 'Oswald', sans-serif; margin-bottom: 10px;">Quality Standard</h4>
+          <p style="font-size: 0.9rem;">Every dish leaves our kitchen only when it meets our strict taste and quality check.</p>
+        </div>
+
+      </div>
+
+      <!-- Responsive override for small screens -->
+      <style>
+        @media (max-width: 700px) {
+          .values-3col { grid-template-columns: 1fr !important; }
+        }
+      </style>
+
+    </section>
+
+
+    <!-- ---- MEET THE TEAM ---- -->
+    <section class="section" aria-label="Our team">
+      <div class="section-title">
+        <h2>Meet The Team</h2>
+        <p>The passionate people who make Veetros great every day.</p>
+      </div>
+
+      <div class="team-grid">
+
+        <!-- Team Member 1 -->
+        <div class="team-card">
+          <img src="images/vee2.jpg"
+               alt="Chef Victor, Head Chef at Veetros restaurant"
+               width="400" height="220" />
+          <div class="team-card-info">
+            <h4>Vee Mampeezy</h4>
+            <p>Founder</p>
+          </div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="team-card">
+          <img src="images/img2.jpg"
+               alt="Tshegofatso, Restaurant Manager at Veetros"
+               width="400" height="220" />
+          <div class="team-card-info">
+            <h4>Tshegofatso Dube</h4>
+            <p>Restaurant Manager</p>
+          </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="team-card">
+          <img src="images/img1.jpg"
+               alt="Kefilwe, Customer Experience Lead at Veetros"
+               width="400" height="220" />
+          <div class="team-card-info">
+            <h4>Kefilwe Sithole</h4>
+            <p>Customer Experience Lead</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ======================================================
+       FOOTER (Same on all pages)
+  ======================================================= -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">VEE<span>TRO</span>S</span>
+        <p>Botswana's favourite fast food restaurant. Bold flavours, fresh ingredients, and a passion for good food.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Menu</h4>
+        <ul>
+          <li><a href="menu.html">Burgers</a></li>
+          <li><a href="menu.html">Grilled Chicken</a></li>
+          <li><a href="menu.html">Sides &amp; Fries</a></li>
+          <li><a href="menu.html">Drinks</a></li>
+          <li><a href="menu.html">Family Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <address>
+          <i class="fa-solid fa-location-dot" style="color:#E8001D; margin-right: 8px;"></i> Gaborone, Botswana<br><br>
+          <i class="fa-solid fa-phone" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="tel:+2671234567" style="color:#aaa;">+267 123 4567</a><br><br>
+          <i class="fa-solid fa-envelope" style="color:#E8001D; margin-right: 8px;"></i>
+          <a href="mailto:info@veetros.co.bw" style="color:#aaa;">info@veetros.co.bw</a><br><br>
+          <i class="fa-solid fa-clock" style="color:#E8001D; margin-right: 8px;"></i> Mon–Sun: 8:00 AM – 10:00 PM
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <a href="index.html">VEETROS</a>. All rights reserved. |
+        Follow us on <a href="https://www.facebook.com/Veetros" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Custom JS (no Bootstrap JS here) -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
